@@ -1,0 +1,30 @@
+version: 1
+site_type:
+  values:
+  - Government
+  - Military
+  - Enterprise
+  labels_zh:
+    Government: 政府机构
+    Military: 国防
+    Enterprise: 商业公司
+region:
+  values:
+  - USA
+  - TW
+  labels_zh:
+    USA: 美国
+    TW: 台湾
+status:
+  values:
+  - ok
+  - blocked
+  - unreachable
+  - unknown
+card_template:
+  name: 网站名称
+  url: https://example.com
+  site_type: Government
+  region: USA
+  status: unknown
+  checked_at: null

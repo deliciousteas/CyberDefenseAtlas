@@ -1,0 +1,5 @@
+{
+  "schema_version": "device_enrichment_v4",
+  "demo_only": true,
+  "description": "Entirely fictional offline fixture. No crawling, model calls or CVE searches were performed."
+}

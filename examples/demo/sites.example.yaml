@@ -1,0 +1,6 @@
+sites:
+  - name: 虚构演示厂商
+    url: https://vendor.example.invalid
+    site_type: Enterprise
+    region: USA
+    status: unknown

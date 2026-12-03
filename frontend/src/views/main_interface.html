@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网络防御设备知识库 · 虚构静态演示</title><style>
+:root{--ink:#173a5e;--ink2:#2e6da4;--line:#dbe5f0;--soft:#5c6f82;--accent:#c8802f;--bg:#f4f7fb;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--bg);color:#32404d;line-height:1.75;-webkit-font-smoothing:antialiased}
+header{padding:30px 40px 24px;background:#f8fafd;border-bottom:1px solid var(--line)}
+header h1{margin:0 0 10px;color:var(--ink);font-size:27px;font-weight:700;letter-spacing:.4px}
+.intro{color:var(--soft);font-size:14px;margin:0;max-width:1120px;line-height:1.95}
+.wrap{padding:28px 40px 96px}
+.chartbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px 22px;margin-bottom:28px;font-size:20px;color:var(--ink);font-weight:700}
+.chartnote{color:var(--soft);font-size:13px;margin:0 0 14px;line-height:1.8}
+.chartimg{display:block;width:100%;max-width:820px;height:auto;margin:0 auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+section.tactic{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 20px 20px;margin-bottom:24px;font-size:20px;margin:0 0 6px;cursor:pointer;user-select:none;display:flex;align-items:center;gap:11px;padding:12px 8px;border-radius:10px}
+.th:hover{background:#f1f6fc}
+.th .no{background:var(--ink);color:#fff;border-radius:7px;font-size:14px;padding:2px 9px;font-weight:600;flex:none}
+.th .t{font-weight:700;flex:none}
+.cnt{font-size:13px;color:var(--accent);font-weight:600;flex:none}
+.arrow{color:var(--soft);font-size:14px;transition:transform .18s}
+section.tactic.collapsed .body{display:none}
+section.tactic.collapsed .arrow{transform:rotate(-90deg)}
+.th .lead{color:var(--soft);font-size:13px;font-weight:normal;flex:1;min-width:0;line-height:1.7}
+.body{display:grid;grid-template-columns:repeat(auto-fill,minmax(378px,1fr));gap:18px;align-items:start}
+.sub{background:#fafcff;border:1px solid #e7eff8;border-radius:12px;padding:13px 15px;margin:0}
+.sub h3,.l3 h4{cursor:pointer;user-select:none;display:flex;align-items:center;gap:7px}
+.sub h3{font-size:16px;color:var(--ink);margin:0 0 6px;font-weight:700}
+.sub h3::before,.l3 h4::before{content:"▾";color:var(--soft);font-size:12px;transition:transform .18s;flex:none}
+.sub.collapsed h3::before,.l3.collapsed h4::before{transform:rotate(-90deg)}
+.sub.collapsed .l3wrap,.l3.collapsed .formcards{display:none}
+.no2{color:var(--accent);font-weight:700;font-size:13.5px;flex:none}
+.no3{color:var(--ink2);font-weight:700;font-size:12.5px;flex:none}
+.subdef{color:var(--soft);font-size:12.5px;margin:0 0 10px;padding-left:20px;line-height:1.75}
+.l3wrap{margin-top:4px}
+.l3{margin:8px 0 4px 6px;padding-left:12px;border-left:2px solid #e6eef8}
+.l3 h4{font-size:14px;color:var(--ink2);margin:0 0 4px;font-weight:600}
+.t3{font-weight:600}
+.l3def{color:var(--soft);font-size:12.5px;margin:0 0 9px;padding-left:20px;line-height:1.75}
+.tdetail{border:1px solid #cfe0f0;background:#eef5fb;color:var(--ink2);border-radius:6px;font-size:11px;padding:1px 8px;cursor:pointer;font-family:inherit;flex:none}
+.tdetail:hover{background:#e2eefa}
+.formcards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:2px}
+.formcard{background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+.fhead{font-weight:700;color:var(--ink);font-size:13.5px;margin-bottom:9px;border-bottom:1px solid var(--line);padding-bottom:7px;display:flex;justify-content:space-between;align-items:center}
+.flist{display:flex;flex-direction:column;gap:7px;max-height:189px;overflow-y:auto;padding-right:4px}
+.flist::-webkit-scrollbar{width:7px}
+.flist::-webkit-scrollbar-thumb{background:#cddaea;border-radius:4px}
+.flist::-webkit-scrollbar-thumb:hover{background:#b3c6dc}
+.frow{font-size:12.5px;line-height:1.55;padding-bottom:7px;border-bottom:1px dashed #edf2f8}
+.frow:last-child{border-bottom:0;padding-bottom:0}
+.fname{font-weight:600;color:var(--ink);text-decoration:none}
+a.fname:hover{color:var(--ink2);text-decoration:underline}
+.fmeta{color:var(--soft);margin-left:8px}
+#mask{position:fixed;inset:0;background:rgba(15,32,50,.5);display:none;z-index:50}
+#dlg{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(780px,92vw);max-height:84vh;overflow:auto;background:#fff;border-radius:14px;z-index:60;display:none;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff}
+#dlg .dh h3{margin:0;color:var(--ink);font-size:20px}
+#dlg .close{position:absolute;right:18px;top:14px;font-size:22px;color:var(--soft);cursor:pointer;border:0;background:none}
+#dlg .db{padding:10px 26px 26px}
+#dlg .sec{margin-top:16px}
+#dlg .sec h4{color:var(--ink);font-size:14px;margin:0 0 6px;border-left:3px solid var(--ink2);padding-left:9px}
+#dlg .sec p,#dlg .sec li{font-size:14px;margin:5px 0;line-height:1.8}
+#dlg .sec ul{margin:5px 0 0;padding-left:20px}
+#dlg .pill{display:inline-block;background:#eef5fb;color:var(--ink);border-radius:999px;padding:1px 10px;font-size:12px;margin:2px 4px 0 0}
+#dlg a{color:var(--ink2)}
+
+.demo-controls{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}input,select,button{font:inherit;padding:8px;border:1px solid #b6c5d4;background:white}summary{cursor:pointer}.demo-label{color:#9b4815}
+</style></head><body>
+<header><h1>网络防御设备知识库</h1><p class="intro demo-label">历史页面的脱敏演示：以下厂商、设备、类别和能力全部虚构。未查询 CVE，不含真实研究词表或采集记录。</p></header>
+<main class="wrap"><div class="demo-controls"><label>搜索 <input id="query" type="search" placeholder="搜索虚构厂商或设备"></label>
+<label>地区 <select id="region"><option value="">全部</option><option>美国</option><option>台湾</option></select></label>
+<label>形态 <select id="form"><option value="">全部</option><option>软件</option><option>硬件</option></select></label><button id="reset" type="button">重置</button></div>
+<p id="count" role="status"></p><section class="tactic"><h2 class="th">示例一级1设备</h2><p>此虚构分组仅展示页面布局和交互。</p><div class="body" id="cards"></div></section></main>
+<script>
+const devices=[
+ {name:'虚构演示设备1',vendor:'虚构演示厂商1',region:'美国',form:'软件',category:'示例二级1设备',capability:'示例能力1',url:'https://vendor-1.example.invalid/device'},
+ {name:'虚构演示设备2',vendor:'虚构演示厂商2',region:'台湾',form:'硬件',category:'示例二级2设备',capability:'示例能力2',url:'https://vendor-2.example.invalid/device'}
+];
+const query=document.getElementById('query'),region=document.getElementById('region'),form=document.getElementById('form');
+function render(){
+ const selected=devices.filter(d=>(d.name+d.vendor).includes(query.value)&&(!region.value||d.region===region.value)&&(!form.value||d.form===form.value));
+ document.getElementById('count').textContent='符合条件的虚构设备：'+selected.length+' 台';
+ const cards=document.getElementById('cards');cards.replaceChildren();
+ for(const d of selected){const card=document.createElement('details');card.className='sub';
+  const title=document.createElement('summary');title.textContent=d.name+' · '+d.vendor;card.append(title);
+  const text=document.createElement('p');text.textContent=d.region+' / '+d.form+' / '+d.category+' / '+d.capability+'。分类状态：待审核；仅为虚构演示。';card.append(text);
+  const source=document.createElement('p');source.textContent='虚构来源（不可访问）：'+d.url;card.append(source);cards.append(card);
+ }
+}
+for(const control of [query,region,form])control.addEventListener('input',render);
+document.getElementById('reset').addEventListener('click',()=>{query.value='';region.value='';form.value='';render()});render();
+</script></body></html>

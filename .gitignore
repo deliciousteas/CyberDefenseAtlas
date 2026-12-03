@@ -1,0 +1,50 @@
+# Credentials and local settings
+*.key
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+**/sites.yaml
+**/sites.backup-*.yaml
+AGENTS.md
+spec.md
+网络防御设备分类体系.md
+
+# Private research inputs and outputs
+/backend/app/config/sites_reference_config/*
+!/backend/app/config/sites_reference_config/site_card.yaml
+/backend/app/config/llm_config/*
+!/backend/app/config/llm_config/llm.yaml
+/backend/app/config/network_devices_taxonomy/
+/backend/app/config/paddleOCR_config/
+**/results/
+/data/
+/config/
+/archive/
+/local/
+**/pages/
+*.log
+*.bak
+
+# Explicitly approved README image exceptions only
+/doc/*
+!/doc/figures/
+/doc/figures/*
+!/doc/figures/network_defense_kb_framework.png
+!/doc/image.png
+!/doc/image-3.png
+
+# Local development and build products
+.venv/
+__pycache__/
+*.py[cod]
+.build/
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+.vscode/
+.idea/
+.DS_Store
+Desktop.ini

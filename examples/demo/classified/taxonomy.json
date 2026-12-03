@@ -1,0 +1,466 @@
+{
+  "version": "9c6e21d3f3e2ae1ef49cac5742e7228bdd601d53792f9bec50eb92a8dec4530b",
+  "source": "examples/demo/taxonomy.md",
+  "classes": [
+    {
+      "id": "class_119ee0a62ceb86653db3",
+      "name": "示例一级1设备",
+      "definition": "虚构分组 1，仅用于演示。",
+      "level": 1,
+      "parent_id": null
+    },
+    {
+      "id": "class_4773ca21e1cf0723a17e",
+      "name": "示例一级2设备",
+      "definition": "虚构分组 2，仅用于演示。",
+      "level": 1,
+      "parent_id": null
+    },
+    {
+      "id": "class_14a909f993b7f9e6f794",
+      "name": "示例一级3设备",
+      "definition": "虚构分组 3，仅用于演示。",
+      "level": 1,
+      "parent_id": null
+    },
+    {
+      "id": "class_ce8cddde6f79e2a38523",
+      "name": "示例一级4设备",
+      "definition": "虚构分组 4，仅用于演示。",
+      "level": 1,
+      "parent_id": null
+    },
+    {
+      "id": "class_f75377c9237e014cac47",
+      "name": "示例一级5设备",
+      "definition": "虚构分组 5，仅用于演示。",
+      "level": 1,
+      "parent_id": null
+    },
+    {
+      "id": "class_673ab806e92f2010bc86",
+      "name": "示例一级6设备",
+      "definition": "虚构分组 6，仅用于演示。",
+      "level": 1,
+      "parent_id": null
+    },
+    {
+      "id": "class_8497f27f499799ec15a9",
+      "name": "示例二级1设备",
+      "definition": "虚构设备类别 1，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_119ee0a62ceb86653db3"
+    },
+    {
+      "id": "class_bc2eec620ec0ab84ad74",
+      "name": "示例二级2设备",
+      "definition": "虚构设备类别 2，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_119ee0a62ceb86653db3"
+    },
+    {
+      "id": "class_ce345a90b8cb18881ac7",
+      "name": "示例二级3设备",
+      "definition": "虚构设备类别 3，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_119ee0a62ceb86653db3"
+    },
+    {
+      "id": "class_f7c665f4836910846b4a",
+      "name": "示例二级4设备",
+      "definition": "虚构设备类别 4，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_119ee0a62ceb86653db3"
+    },
+    {
+      "id": "class_0fa8d97e8a16dabe5219",
+      "name": "示例二级5设备",
+      "definition": "虚构设备类别 5，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_119ee0a62ceb86653db3"
+    },
+    {
+      "id": "class_6195cc2bf5367ab017b2",
+      "name": "示例二级6设备",
+      "definition": "虚构设备类别 6，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_4773ca21e1cf0723a17e"
+    },
+    {
+      "id": "class_d1781bbddfc19bd0eea7",
+      "name": "示例二级7设备",
+      "definition": "虚构设备类别 7，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_4773ca21e1cf0723a17e"
+    },
+    {
+      "id": "class_f1833fba4295613f8ee3",
+      "name": "示例二级8设备",
+      "definition": "虚构设备类别 8，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_4773ca21e1cf0723a17e"
+    },
+    {
+      "id": "class_022f76ece042c285a6de",
+      "name": "示例二级9设备",
+      "definition": "虚构设备类别 9，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_4773ca21e1cf0723a17e"
+    },
+    {
+      "id": "class_13f7ad349869a2033cfc",
+      "name": "示例二级10设备",
+      "definition": "虚构设备类别 10，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_4773ca21e1cf0723a17e"
+    },
+    {
+      "id": "class_16b7093ef79c3a8fbd9a",
+      "name": "示例二级11设备",
+      "definition": "虚构设备类别 11，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_14a909f993b7f9e6f794"
+    },
+    {
+      "id": "class_f11fecb7fbaf529993bb",
+      "name": "示例二级12设备",
+      "definition": "虚构设备类别 12，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_14a909f993b7f9e6f794"
+    },
+    {
+      "id": "class_11c076c0b8ed41b1933a",
+      "name": "示例二级13设备",
+      "definition": "虚构设备类别 13，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_14a909f993b7f9e6f794"
+    },
+    {
+      "id": "class_fad56516d0bd025c2a9a",
+      "name": "示例二级14设备",
+      "definition": "虚构设备类别 14，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_14a909f993b7f9e6f794"
+    },
+    {
+      "id": "class_404b858a6e4604aa79bc",
+      "name": "示例二级15设备",
+      "definition": "虚构设备类别 15，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_ce8cddde6f79e2a38523"
+    },
+    {
+      "id": "class_abacbcac9cfad3a1dcc5",
+      "name": "示例二级16设备",
+      "definition": "虚构设备类别 16，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_ce8cddde6f79e2a38523"
+    },
+    {
+      "id": "class_865ddd677dc42a065b15",
+      "name": "示例二级17设备",
+      "definition": "虚构设备类别 17，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_ce8cddde6f79e2a38523"
+    },
+    {
+      "id": "class_562fa2db840b15b36a0b",
+      "name": "示例二级18设备",
+      "definition": "虚构设备类别 18，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_ce8cddde6f79e2a38523"
+    },
+    {
+      "id": "class_b85a6fa00354ed750d7a",
+      "name": "示例二级19设备",
+      "definition": "虚构设备类别 19，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_f75377c9237e014cac47"
+    },
+    {
+      "id": "class_39aa461ef6e10d7d7311",
+      "name": "示例二级20设备",
+      "definition": "虚构设备类别 20，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_f75377c9237e014cac47"
+    },
+    {
+      "id": "class_d32ccd9072b8f80db275",
+      "name": "示例二级21设备",
+      "definition": "虚构设备类别 21，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_f75377c9237e014cac47"
+    },
+    {
+      "id": "class_69859ddceb1f941b33be",
+      "name": "示例二级22设备",
+      "definition": "虚构设备类别 22，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_f75377c9237e014cac47"
+    },
+    {
+      "id": "class_b54028f475ee555a2a4a",
+      "name": "示例二级23设备",
+      "definition": "虚构设备类别 23，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_673ab806e92f2010bc86"
+    },
+    {
+      "id": "class_0d0054679a11254b78c3",
+      "name": "示例二级24设备",
+      "definition": "虚构设备类别 24，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_673ab806e92f2010bc86"
+    },
+    {
+      "id": "class_3bebffa3f9b71427c186",
+      "name": "示例二级25设备",
+      "definition": "虚构设备类别 25，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_673ab806e92f2010bc86"
+    },
+    {
+      "id": "class_7c495105553c7c350d3e",
+      "name": "示例二级26设备",
+      "definition": "虚构设备类别 26，不代表真实研究分类。",
+      "level": 2,
+      "parent_id": "class_673ab806e92f2010bc86"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "capability_17d474bbc1f67e99420d",
+      "name": "示例能力1",
+      "definition": "虚构能力 1，仅验证数据流。",
+      "group_id": "class_8497f27f499799ec15a9",
+      "reference_terms": [
+        "demo-1"
+      ]
+    },
+    {
+      "id": "capability_85d190576e9e410b1cc9",
+      "name": "示例能力2",
+      "definition": "虚构能力 2，仅验证数据流。",
+      "group_id": "class_bc2eec620ec0ab84ad74",
+      "reference_terms": [
+        "demo-2"
+      ]
+    },
+    {
+      "id": "capability_45205aee0fd3417c8f2b",
+      "name": "示例能力3",
+      "definition": "虚构能力 3，仅验证数据流。",
+      "group_id": "class_ce345a90b8cb18881ac7",
+      "reference_terms": [
+        "demo-3"
+      ]
+    },
+    {
+      "id": "capability_4d152579b708dacc5042",
+      "name": "示例能力4",
+      "definition": "虚构能力 4，仅验证数据流。",
+      "group_id": "class_f7c665f4836910846b4a",
+      "reference_terms": [
+        "demo-4"
+      ]
+    },
+    {
+      "id": "capability_46ac15c2bbf45d7aa5dd",
+      "name": "示例能力5",
+      "definition": "虚构能力 5，仅验证数据流。",
+      "group_id": "class_0fa8d97e8a16dabe5219",
+      "reference_terms": [
+        "demo-5"
+      ]
+    },
+    {
+      "id": "capability_9015c18de93eec25e195",
+      "name": "示例能力6",
+      "definition": "虚构能力 6，仅验证数据流。",
+      "group_id": "class_6195cc2bf5367ab017b2",
+      "reference_terms": [
+        "demo-6"
+      ]
+    },
+    {
+      "id": "capability_67779382740b36cc4b28",
+      "name": "示例能力7",
+      "definition": "虚构能力 7，仅验证数据流。",
+      "group_id": "class_d1781bbddfc19bd0eea7",
+      "reference_terms": [
+        "demo-7"
+      ]
+    },
+    {
+      "id": "capability_6998335d1d5f675d402a",
+      "name": "示例能力8",
+      "definition": "虚构能力 8，仅验证数据流。",
+      "group_id": "class_f1833fba4295613f8ee3",
+      "reference_terms": [
+        "demo-8"
+      ]
+    },
+    {
+      "id": "capability_93a545869ed66480ee8a",
+      "name": "示例能力9",
+      "definition": "虚构能力 9，仅验证数据流。",
+      "group_id": "class_022f76ece042c285a6de",
+      "reference_terms": [
+        "demo-9"
+      ]
+    },
+    {
+      "id": "capability_00a91f893bce89278c80",
+      "name": "示例能力10",
+      "definition": "虚构能力 10，仅验证数据流。",
+      "group_id": "class_13f7ad349869a2033cfc",
+      "reference_terms": [
+        "demo-10"
+      ]
+    },
+    {
+      "id": "capability_4f13f7423aa94d12d956",
+      "name": "示例能力11",
+      "definition": "虚构能力 11，仅验证数据流。",
+      "group_id": "class_16b7093ef79c3a8fbd9a",
+      "reference_terms": [
+        "demo-11"
+      ]
+    },
+    {
+      "id": "capability_f4acab2e22aca2750498",
+      "name": "示例能力12",
+      "definition": "虚构能力 12，仅验证数据流。",
+      "group_id": "class_f11fecb7fbaf529993bb",
+      "reference_terms": [
+        "demo-12"
+      ]
+    },
+    {
+      "id": "capability_d1243e3af2d4e38fcfb4",
+      "name": "示例能力13",
+      "definition": "虚构能力 13，仅验证数据流。",
+      "group_id": "class_11c076c0b8ed41b1933a",
+      "reference_terms": [
+        "demo-13"
+      ]
+    },
+    {
+      "id": "capability_6c83f9cde01c16df7361",
+      "name": "示例能力14",
+      "definition": "虚构能力 14，仅验证数据流。",
+      "group_id": "class_fad56516d0bd025c2a9a",
+      "reference_terms": [
+        "demo-14"
+      ]
+    },
+    {
+      "id": "capability_a6d49dd4c9e644dda5e9",
+      "name": "示例能力15",
+      "definition": "虚构能力 15，仅验证数据流。",
+      "group_id": "class_404b858a6e4604aa79bc",
+      "reference_terms": [
+        "demo-15"
+      ]
+    },
+    {
+      "id": "capability_9b9b276ac84758c77e98",
+      "name": "示例能力16",
+      "definition": "虚构能力 16，仅验证数据流。",
+      "group_id": "class_abacbcac9cfad3a1dcc5",
+      "reference_terms": [
+        "demo-16"
+      ]
+    },
+    {
+      "id": "capability_0001a78417b93f0f746c",
+      "name": "示例能力17",
+      "definition": "虚构能力 17，仅验证数据流。",
+      "group_id": "class_865ddd677dc42a065b15",
+      "reference_terms": [
+        "demo-17"
+      ]
+    },
+    {
+      "id": "capability_f9107aad88bb46bdc84f",
+      "name": "示例能力18",
+      "definition": "虚构能力 18，仅验证数据流。",
+      "group_id": "class_562fa2db840b15b36a0b",
+      "reference_terms": [
+        "demo-18"
+      ]
+    },
+    {
+      "id": "capability_85787cdab03b3edc2357",
+      "name": "示例能力19",
+      "definition": "虚构能力 19，仅验证数据流。",
+      "group_id": "class_b85a6fa00354ed750d7a",
+      "reference_terms": [
+        "demo-19"
+      ]
+    },
+    {
+      "id": "capability_e375a1c13ecd34111a41",
+      "name": "示例能力20",
+      "definition": "虚构能力 20，仅验证数据流。",
+      "group_id": "class_39aa461ef6e10d7d7311",
+      "reference_terms": [
+        "demo-20"
+      ]
+    },
+    {
+      "id": "capability_66ed0adec13d5c745503",
+      "name": "示例能力21",
+      "definition": "虚构能力 21，仅验证数据流。",
+      "group_id": "class_d32ccd9072b8f80db275",
+      "reference_terms": [
+        "demo-21"
+      ]
+    },
+    {
+      "id": "capability_b9e4987e521f6cda469d",
+      "name": "示例能力22",
+      "definition": "虚构能力 22，仅验证数据流。",
+      "group_id": "class_69859ddceb1f941b33be",
+      "reference_terms": [
+        "demo-22"
+      ]
+    },
+    {
+      "id": "capability_ef2ab218546b24875751",
+      "name": "示例能力23",
+      "definition": "虚构能力 23，仅验证数据流。",
+      "group_id": "class_b54028f475ee555a2a4a",
+      "reference_terms": [
+        "demo-23"
+      ]
+    },
+    {
+      "id": "capability_2b22f075f616f55cedee",
+      "name": "示例能力24",
+      "definition": "虚构能力 24，仅验证数据流。",
+      "group_id": "class_0d0054679a11254b78c3",
+      "reference_terms": [
+        "demo-24"
+      ]
+    },
+    {
+      "id": "capability_c781d5366afc6e135684",
+      "name": "示例能力25",
+      "definition": "虚构能力 25，仅验证数据流。",
+      "group_id": "class_3bebffa3f9b71427c186",
+      "reference_terms": [
+        "demo-25"
+      ]
+    },
+    {
+      "id": "capability_ee814001e65ddca40f40",
+      "name": "示例能力26",
+      "definition": "虚构能力 26，仅验证数据流。",
+      "group_id": "class_7c495105553c7c350d3e",
+      "reference_terms": [
+        "demo-26"
+      ]
+    }
+  ]
+}

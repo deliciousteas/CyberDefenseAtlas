@@ -1,0 +1,17 @@
+# 大模型调用配置
+
+
+provider: deepseek
+base_url: https://api.deepseek.com
+
+# deepseek-chat   通用对话模型，抽取任务够用，速度快
+# deepseek-reasoner 推理模型，慢一些，复杂语义判断更稳
+model: deepseek-chat
+
+api_key_env: DEEPSEEK_API_KEY
+api_key_file: config/deepseek.key
+
+# 抽取是确定性任务，温度设 0 减少发挥
+temperature: 0
+max_tokens: 8192
+timeout: 180

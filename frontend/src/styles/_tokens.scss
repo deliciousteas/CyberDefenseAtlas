@@ -1,0 +1,18 @@
+@use 'sass:map';
+
+$palette: (navy: #173B55, gray: #667085, white: #FFFFFF);
+$colors: (
+  text-primary: map.get($palette, navy),
+  text-secondary: map.get($palette, gray),
+  surface: map.get($palette, white),
+  border: map.get($palette, gray),
+  interactive: map.get($palette, navy),
+  on-interactive: map.get($palette, white),
+  graph-node: map.get($palette, navy),
+  graph-edge: map.get($palette, gray)
+);
+
+:root {
+  @each $name, $value in $colors { --color-#{$name}: #{$value}; }
+  --font-interface: 'Microsoft YaHei', sans-serif;
+}

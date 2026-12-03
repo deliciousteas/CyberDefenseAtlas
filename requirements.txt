@@ -1,0 +1,29 @@
+# 项目直接依赖；传递依赖由 pip 解析，不使用完整环境导出覆盖本文件。
+# 基于项目 Python 3.12 虚拟环境固定版本。
+
+# 网站采集、HTTP 请求与 robots 规则
+Scrapy==2.20.0
+requests==2.34.2
+Protego==0.7.0
+
+# 网页正文提取
+trafilatura==2.3.1
+
+# DeepSeek 的 OpenAI 兼容接口与模型输出校验
+pydantic-ai-slim[openai]==2.71.0
+pydantic==2.14.4
+
+# 配置读取与进度显示
+PyYAML==6.0.3
+tqdm==4.70.1
+
+# RDF 知识库构建与查询
+rdflib==7.5.0
+
+# URL 词频统计图与词云
+matplotlib==3.11.2
+seaborn==0.13.2
+wordcloud==1.9.6
+
+# 测试直接使用的异步接口（同时为 Scrapy 的运行依赖）
+Twisted==26.10.0

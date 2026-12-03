@@ -1,0 +1,96 @@
+[
+  {
+    "name": "虚构演示设备1",
+    "vendor": "虚构演示厂商1",
+    "device_form": "软件",
+    "region": "美国",
+    "device_specs": "Fictional demonstration device 1 provides demonstration capability 1.",
+    "cve": [],
+    "metadata": {
+      "device_id": "00000000-0000-4000-8000-000000000001",
+      "confidence": "低",
+      "sources": [
+        {
+          "record_id": "0",
+          "url": "https://vendor-1.example.invalid/device",
+          "description": "Fictional demonstration device 1 provides demonstration capability 1.",
+          "markdown_file": "body-1.md"
+        }
+      ],
+      "cve_search": {
+        "status": "not_matched"
+      },
+      "demo_only": true
+    },
+    "classification": {
+      "category": {
+        "first_devices_class": "示例一级1设备",
+        "second_devices_class": "示例二级1设备",
+        "confidence": "低",
+        "classification_reason": "虚构演示建议，未经人工审核。",
+        "evidence": {
+          "source_url": "https://vendor-1.example.invalid/device",
+          "quote": "Fictional demonstration device 1 provides demonstration capability 1."
+        }
+      },
+      "capability": [
+        {
+          "capability_name": "示例能力1",
+          "confidence": "低",
+          "classification_reason": "虚构演示建议，未经人工审核。",
+          "evidence": {
+            "source_url": "https://vendor-1.example.invalid/device",
+            "quote": "Fictional demonstration device 1 provides demonstration capability 1."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "虚构演示设备2",
+    "vendor": "虚构演示厂商2",
+    "device_form": "硬件",
+    "region": "台湾",
+    "device_specs": "Fictional demonstration device 2 provides demonstration capability 2.",
+    "cve": [],
+    "metadata": {
+      "device_id": "00000000-0000-4000-8000-000000000002",
+      "confidence": "低",
+      "sources": [
+        {
+          "record_id": "0",
+          "url": "https://vendor-2.example.invalid/device",
+          "description": "Fictional demonstration device 2 provides demonstration capability 2.",
+          "markdown_file": "body-2.md"
+        }
+      ],
+      "cve_search": {
+        "status": "not_matched"
+      },
+      "demo_only": true
+    },
+    "classification": {
+      "category": {
+        "first_devices_class": "示例一级1设备",
+        "second_devices_class": "示例二级2设备",
+        "confidence": "低",
+        "classification_reason": "虚构演示建议，未经人工审核。",
+        "evidence": {
+          "source_url": "https://vendor-2.example.invalid/device",
+          "quote": "Fictional demonstration device 2 provides demonstration capability 2."
+        }
+      },
+      "capability": [
+        {
+          "capability_name": "示例能力2",
+          "confidence": "低",
+          "classification_reason": "虚构演示建议，未经人工审核。",
+          "evidence": {
+            "source_url": "https://vendor-2.example.invalid/device",
+            "quote": "Fictional demonstration device 2 provides demonstration capability 2."
+          }
+        }
+      ]
+    }
+  }
+]
