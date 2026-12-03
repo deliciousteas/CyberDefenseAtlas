@@ -109,6 +109,3 @@ npm.cmd --prefix frontend run build
 
 启动集成测试需要先完成上述演示建库和前端构建。历史静态页面 frontend/src/views/main_interface.html 仅使用虚构数据，是独立演示，不是当前 Vue 应用入口。
 
-## 4.5 分支发布边界
-
-public-branch 从无父提交的独立历史开始；原本地分支仍可能含私有历史。发布时只显式推送 public-branch，不使用 --all、--mirror 或批量推送标签，不将私有分支合并到本分支。
