@@ -3,7 +3,7 @@
     "name": "虚构演示设备1",
     "vendor": "虚构演示厂商1",
     "device_form": "软件",
-    "region": "美国",
+    "region": "A地区",
     "device_specs": "Fictional demonstration device 1 provides demonstration capability 1.",
     "cve": [],
     "metadata": {
@@ -50,7 +50,7 @@
     "name": "虚构演示设备2",
     "vendor": "虚构演示厂商2",
     "device_form": "硬件",
-    "region": "台湾",
+    "region": "B地区",
     "device_specs": "Fictional demonstration device 2 provides demonstration capability 2.",
     "cve": [],
     "metadata": {
